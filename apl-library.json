@@ -1,20 +1,20 @@
 {
-  "name": "mastercard_oauth1_signer",
-  "package": "mastercard-oauth1-signer",
-  "version": "1.0.0",
-  "title": "مكتبة mastercard_oauth1_signer — مكتبة oauth1 للغة APL للغة APL",
-  "description": "مكتبة oauth1 للغة APL. كلمات عربية للغة APL تلف حزمة oauth1.",
-  "entry": "mastercard_oauth1_signer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mastercard-oauth1-signer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mastercard_oauth1_signer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mastercard_oauth1_signer"
+ "name": "mastercard_oauth1_signer",
+ "package": "mastercard-oauth1-signer",
+ "version": "1.0.0",
+ "title": "مكتبة mastercard_oauth1_signer للغة APL",
+ "description": "مكتبة oauth1 للغة APL. كلمات عربية للغة APL تلف حزمة oauth1.",
+ "entry": "mastercard_oauth1_signer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mastercard-oauth1-signer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mastercard_oauth1_signer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mastercard_oauth1_signer"
 }
